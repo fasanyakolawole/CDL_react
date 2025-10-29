@@ -1,70 +1,76 @@
-# Getting Started with Create React App
+# Checkout System - Technical Test
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a technical test by **Michael Fasanya**.
+
+A React-based checkout system application that implements pricing rules with special offers for multiple items.
+
+## Features
+
+- Add items (A, B, C, D) to the basket
+- Automatic calculation of subtotals with special pricing rules:
+  - **Item A:** 50p each, or 3 for £1.30
+  - **Item B:** 30p each, or 2 for 45p
+  - **Item C:** 20p each
+  - **Item D:** 15p each
+- Real-time basket display
+- Item subtotals calculation
+- Final total calculation
+- Reset functionality
+
+## Installation
+
+1. Clone or download this repository
+2. Navigate to the project directory:
+   ```bash
+   cd checkout-frontend
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+## Running the Application
+
+To start the development server:
+
+```bash
+ npm start
+```
+
+The application will open in your browser at [http://localhost:3000](http://localhost:3000).
+
+The page will reload automatically when you make changes to the code.
+
+## Testing
+
+The application has been tested and verified to work correctly. Below is a screenshot showing the application in action:
+
+![Checkout System Screenshot](screenshot.png)
+
+The screenshot demonstrates:
+- Pricing rules display
+- Item input functionality
+- Basket display (showing items: A, A, A, C, D, B, B)
+- Item subtotals calculation:
+  - A × 3: £1.30 (3 for £1.30 deal applied)
+  - C × 1: £0.20
+  - D × 1: £0.15
+  - B × 2: £0.45 (2 for 45p deal applied)
 
 ## Available Scripts
 
-In the project directory, you can run:
-
 ### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Runs the app in development mode at [http://localhost:3000](http://localhost:3000)
 
 ### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Launches the test runner in interactive watch mode
 
 ### `npm run build`
+Builds the app for production to the `build` folder
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Technology Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- React 19.2.0
+- Bootstrap 5.3.8
+- Create React App
